@@ -7,7 +7,7 @@ def test_metrics():
     ranked = ["a", "x", "b", "c"]
     relevant = {"a", "b", "c"}
     assert precision_at_k(ranked, relevant, 2) == 0.5
-    assert recall_at_k(ranked, relevant, 2) == pytest.approx(2 / 3)
+    assert recall_at_k(ranked, relevant, 2) == pytest.approx(1 / 3)
     assert 0 < ndcg_at_k(ranked, relevant, 3) <= 1
 
 
