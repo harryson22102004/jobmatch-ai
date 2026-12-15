@@ -1,3 +1,4 @@
+# CI workflow: run the test suite after repository changes.
 name: Tests
 
 on:
